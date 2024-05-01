@@ -1,4 +1,4 @@
-## Checkpoint 8 - Índice
+Checkpoint 8 - Índice
 
 1. ¿Qué tipo de bucles hay en JS?
 
